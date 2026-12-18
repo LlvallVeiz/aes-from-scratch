@@ -1,0 +1,9 @@
+plaintext : AES from scratch: SubBytes, ShiftRows, MixColumns!
+key       : AES-256 000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f
+iv        : a0a1a2a3a4a5a6a7a8a9aaabacadaeaf
+ECB  ct (64 bytes): 88a708495519adce59f6c2f5213cf48d9f6e2905204c4bb1f7da54845acb468695bc8e9c0f8e7c195ab9e5006c167b1b7894cba28709c890180f96eee9baa24f
+ECB  roundtrip ok : true
+CBC  ct (64 bytes): eff872153c868c9852c5e6718cd0b2c5d8e97f496a281d76af99fb6b1a0789568099a342df88144fa9fd35549258f31d15c712906437db684888d54e86f25d1a
+CBC  roundtrip ok : true
+CTR  ct (50 bytes): 9dda52dd10ca13602f388bf76a7f8f88dbf1b8641e03ec5c89f9d4aa3458baf9edb98bd59b4bb9471cd643efc19aee1fbc03
+CTR  roundtrip ok : true

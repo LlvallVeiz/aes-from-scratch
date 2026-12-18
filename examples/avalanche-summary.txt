@@ -1,0 +1,4 @@
+trials=2048
+seed=42
+plaintext_flip_pct=49.9531
+key_flip_pct=50.0984
